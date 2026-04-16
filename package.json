@@ -1,0 +1,23 @@
+{
+  "name": "salesforce-schedule-export",
+  "version": "1.0.0",
+  "description": "Scheduled Salesforce data export backup to Google Drive",
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "start": "functions-framework --target=salesforceBackup --source=src",
+    "start:local": "node -r dotenv/config node_modules/.bin/functions-framework --target=salesforceBackup --source=src dotenv_config_path=./.env.local",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.4.0",
+    "@google-cloud/secret-manager": "^5.6.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

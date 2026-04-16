@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+!.env.local.example
+*.log
+.DS_Store
+dist/
+service-account-key.json
+.keys/
+*.key.json
+CLAUDE.md

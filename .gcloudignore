@@ -1,0 +1,11 @@
+.gcloudignore
+.git
+.gitignore
+node_modules
+.env
+.env.local
+*.log
+original-apps-script.gs
+CLAUDE.md
+README.md
+scripts/
